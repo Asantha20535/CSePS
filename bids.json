@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "bidder": "VK",
+        "auction": "Books",
+        "encrypted_bid": {
+            "ephemeral_public": "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUZrd0V3WUhLb1pJemowQ0FRWUlLb1pJemowREFRY0RRZ0FFQ3pKaFpTUkhnNnNTRStNaXlIWERxeHlPd2NaRApkLy9LYVdtSU5hU1dkL1l0M2k3enBEK2NadFVNcjFKTFNMaXVvWlZwYkJvS0UyWmJrOGdWdVB5YmdnPT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==",
+            "nonce": "t5k//EVUNldwnR/M",
+            "ciphertext": "YWq9xva4+NAKUYC0GpM21m7lWyE="
+        }
+    }
+]

@@ -1,5 +1,5 @@
 import os
-from bidder import register_bidder, submit_bid
+from bidder import register_bidder, submit_bid, setup_auction
 from authority import decrypt_bids, setup_authority
 
 if not os.path.exists("keys"):
@@ -14,6 +14,11 @@ def initialize_files():
         with open("bids.json", "w") as f:
             f.write("[]")
 
+    # ensure auctions file exists
+    if not os.path.exists("auctions.json"):
+        with open("auctions.json", "w") as f:
+            f.write("[]")
+
 initialize_files()
 
 def main():
@@ -21,9 +26,10 @@ def main():
         print("\n--- CSePS System ---")
         print("1. Setup Authority")
         print("2. Register Bidder")
-        print("3. Submit Bid")
-        print("4. Decrypt Bids (After Deadline)")
-        print("5. Exit")
+        print("3. Setup Auction")
+        print("4. Submit Bid")
+        print("5. Decrypt Bids (After Deadline)")
+        print("6. Exit")
 
         choice = input("Select option: ")
 
@@ -32,10 +38,12 @@ def main():
         elif choice == "2":
             register_bidder()
         elif choice == "3":
-            submit_bid()
+            setup_auction()
         elif choice == "4":
-            decrypt_bids()
+            submit_bid()
         elif choice == "5":
+            decrypt_bids()
+        elif choice == "6":
             break
         else:
             print("Invalid choice.")

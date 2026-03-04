@@ -1,1 +1,9 @@
-[]
+[
+    {
+        "bidder": "VK",
+        "auction": "Books",
+        "hash": "c4fe6b6dbe94790f232013154cb80fc5dd3ec9106d433492f20f038b1ce25656",
+        "signature": "MEYCIQCa/a4dgxb3BNdg9bOjIi3bfJZ3JpIsbYkC4+SvXxwvOAIhAJSnrmbIr8TGVeIszudrx/vN8RAH+ZAGyQm5ZIham7vg",
+        "timestamp": "2026-03-05 00:07:05.035538"
+    }
+]
